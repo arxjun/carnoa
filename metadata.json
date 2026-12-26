@@ -1,0 +1,6 @@
+{
+  "name": "Carnoa",
+  "description": "Artisanal food products and pickles storefront with secure checkout, live order tracking, and admin catalog management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

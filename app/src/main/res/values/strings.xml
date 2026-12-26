@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Carnoa</string>
+    <string name="tagline_artisanal">Small-Batch Artisanal Pickles &amp; Pantry</string>
+    <string name="secure_checkout_badge">256-Bit Encrypted Payment Gateway</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_admin_catalog">Catalog</string>
+    <string name="nav_admin_orders">Fulfillment</string>
+    <string name="nav_admin_settings">Portal</string>
+</resources>
